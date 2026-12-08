@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "dflook/terraform-plan",
+    "synced_tag": "v3.1.0",
+    "synced_commit": "48e90468aecdd1d8ea21617d4cecf0cd7746ff1d",
+    "archived": false
+  }
+}
