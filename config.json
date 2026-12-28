@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "dflook/terraform-plan",
-    "synced_tag": "v3.1.0",
-    "synced_commit": "48e90468aecdd1d8ea21617d4cecf0cd7746ff1d",
+    "synced_tag": "v3.1.3",
+    "synced_commit": "a96e6b967241380e532d9059f275b87a1a4060cb",
     "archived": false
   }
 }
